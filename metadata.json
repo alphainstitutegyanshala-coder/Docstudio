@@ -1,0 +1,6 @@
+{
+  "name": "DocStudio",
+  "description": "Fast, mobile-first document toolkit to combine JPG/PNG images into crisp A4 PDFs and convert between JPG and PNG right in your browser.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
